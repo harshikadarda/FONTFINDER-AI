@@ -1,0 +1,8 @@
+{
+  "name": "FontFinder AI",
+  "description": "Identify and analyze fonts from images, screenshots, logos, and text samples using advanced OCR and AI shape recognition, get Google Font alternatives, download sources, and explore similar font options.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
